@@ -1,0 +1,10 @@
+{
+  "total_messages": 294,
+  "files_processed": 3,
+  "voices_processed": 19,
+  "image_requests": 45,
+  "images_generated": 96,
+  "news_requests": 28,
+  "errors": 54,
+  "tts_requests": 0
+}
